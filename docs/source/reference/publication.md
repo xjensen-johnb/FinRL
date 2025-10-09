@@ -12,3 +12,5 @@ Papers by the Columbia research team can be found at [Google Scholar](https://sc
 |Deep reinforcement learning for automated stock trading: An ensemble strategy| ICAIF 2020 : ACM International Conference on AI in Finance | [paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3690996);<br />[code](https://github.com/AI4Finance-Foundation/Deep-Reinforcement-Learning-for-Automated-Stock-Trading-Ensemble-Strategy-ICAIF-2020)| 46 | 2020|
 |Multi-agent reinforcement learning for liquidation strategy analysis| ICML 2019 Workshop on AI in Finance: Applications and Infrastructure for Multi-Agent Learning| [paper](https://arxiv.org/abs/1906.11046); <br />[code](https://github.com/AI4Finance-Foundation/Liquidation-Analysis-using-Multi-Agent-Reinforcement-Learning-ICML-2019)| 19 | 2019|
 |Practical deep reinforcement learning approach for stock trading| NeurIPS 2018 Workshop on Challenges and Opportunities for AI in Financial Services| [paper](https://arxiv.org/abs/1811.07522); <br />[code](https://github.com/AI4Finance-Foundation/DQN-DDPG_Stock_Trading)| 87| 2018 |
+
+<!-- Auto-update: 2025-10-09T23:25:34.871098 -->
