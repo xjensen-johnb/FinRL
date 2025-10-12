@@ -14,3 +14,5 @@ Papers by the Columbia research team can be found at [Google Scholar](https://sc
 |Practical deep reinforcement learning approach for stock trading| NeurIPS 2018 Workshop on Challenges and Opportunities for AI in Financial Services| [paper](https://arxiv.org/abs/1811.07522); <br />[code](https://github.com/AI4Finance-Foundation/DQN-DDPG_Stock_Trading)| 87| 2018 |
 
 <!-- Auto-update: 2025-10-09T23:25:34.871098 -->
+
+<!-- Auto-update: 2025-10-12T16:35:13.365098 -->
